@@ -1,4 +1,4 @@
-# Goal : Build the image for frontend and push to Docker Hub .
+# Goal : Build the image for frontend and push to Docker Hub . requirements.txtt added
 name: CI
 on:
   push:
